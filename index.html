@@ -2,544 +2,66 @@
 <html lang="id">
   <head>
     <meta charset="UTF-8" />
-    <title>T. Radika</title>
+    <title>T. Radika – Portfolio</title>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link href="https://api.fontshare.com/css?f=general-sans&display=swap" rel="stylesheet"/>
-    <style>
-      :root {
-        font-family: "General Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
-          sans-serif;
-        color-scheme: dark;
-      }
-
-      * {
-        box-sizing: border-box;
-        margin: 0;
-        padding: 0;
-      }
-
-      /* === BACKGROUND NAVY === */
-      body {
-        min-height: 100vh;
-        background: #0f172a; /* NAVY DARK */
-        display: flex;
-        justify-content: center;
-        padding: 32px 16px;
-        color: #e5e7eb;
-      }
-
-      .page {
-        width: 100%;
-        max-width: 1100px;
-      }
-
-      /* WRAPPER UNTUK PROFILE + ABOUT */
-      .main-layout {
-        display: flex;
-        flex-direction: column; /* default: tumpuk atas-bawah */
-        gap: 32px;
-      }
-
-      /* PROFILE CARD */
-      .profile-wrapper {
-        display: flex;
-        justify-content: center;
-      }
-
-      .profile-card {
-        width: 100%;
-        max-width: 430px;
-        background: #020617; /* NAVY BLACK */
-        border-radius: 32px;
-        padding: 28px 28px 28px;
-        border: 1px solid rgba(148, 163, 184, 0.2);
-        box-shadow: 0 24px 45px rgba(0, 0, 0, 0.55);
-        text-align: center;
-      }
-
-      .photo-wrap {
-        width: 150px;
-        height: 170px;
-        margin: 0 auto 18px;
-        border-radius: 20px;
-        overflow: hidden;
-        background: #1e293b;
-      }
-
-      .photo-wrap img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        display: block;
-      }
-
-      /* NAMA */
-      .name-display {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        gap: 8px;
-        margin-top: 10px;
-        margin-bottom: 8px;
-      }
-
-      .name-text {
-        font-size: 20px;
-        font-weight: 600;
-      }
-
-      /* VERIFIED BADGE */
-      .verify-badge {
-        width: 22px;
-        height: 22px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-      }
-
-      /* ROLE BOX */
-      .role-box {
-        background: #111827;
-        border: 1px solid #1e293b;
-        border-radius: 20px;
-        padding: 10px 18px;
-        font-size: 14px;
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        color: #d1d5db;
-        gap: 4px;
-        margin: 0 auto 14px;
-      }
-
-      #role-text {
-        color: #3b82f6;
-        font-weight: 500;
-      }
-
-      /* Cursor typing */
-      .cursor {
-        font-weight: bold;
-        animation: blink 0.7s infinite;
-      }
-
-      @keyframes blink {
-        0%, 100% { opacity: 1; }
-        50% { opacity: 0; }
-      }
-
-      /* === SKILLS SECTION === */
-
-      .skills-block {
-        margin-top: 24px;
-      }
-
-      .skills-title {
-        font-size: 18px;
-        font-weight: 600;
-        margin-bottom: 10px;
-      }
-
-      .skill-row {
-        margin-bottom: 12px;
-      }
-
-      .skill-top {
-        display: flex;
-        justify-content: space-between;
-        font-size: 13px;
-        margin-bottom: 4px;
-      }
-
-      .skill-bar {
-        width: 100%;
-        height: 6px;
-        border-radius: 999px;
-        background: #0b1220;
-        overflow: hidden;
-      }
-
-      .skill-bar-fill {
-        height: 100%;
-        width: 0;
-        border-radius: 999px;
-        background: linear-gradient(90deg, #38bdf8, #1be966);
-      }
-
-      
-      /* === TYPING EFFECT STYLE === */
-      .role {
-        margin-top: 5px;
-        font-size: 14px;
-        color: #9ca3af;
-        margin-bottom: 14px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        gap: 4px;
-      }
-
-      #role-text {
-        color: #38bdf8;
-        font-weight: 500;
-      }
-
-      .cursor {
-        font-weight: 700;
-        color: #38bdf8;
-        animation: blink 0.7s infinite;
-      }
-
-      @keyframes blink {
-        0% { opacity: 1; }
-        50% { opacity: 0; }
-        100% { opacity: 1; }
-      }
-
-      /* SOSMED BUTTONS */
-      .socials {
-        display: flex;
-        justify-content: center;
-        gap: 10px;
-        margin-bottom: 16px;
-        flex-wrap: wrap;
-      }
-
-      .social-btn {
-        width: 38px;
-        height: 38px;
-        border-radius: 999px;
-        background: #0f172a;
-        border: 1px solid #1e293b;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        transition: 0.2s;
-      }
-
-      .social-btn:hover {
-        background: #1e293b;
-        border-color: #334155;
-      }
-
-      .social-btn svg {
-        width: 22px;
-        height: 22px;
-      }
-
-      .info-card {
-        margin-top: 8px;
-        background: #0f172a;
-        border-radius: 18px;
-        border: 1px solid #1e293b;
-        padding: 5px 16px;
-        text-align: left;
-        font-size: 13px;
-      }
-
-      .info-row {
-        display: flex;
-        align-items: center;
-        gap: 12px;
-        padding: 15px 0;
-        border-bottom: 1px solid #1e293b;
-      }
-
-      .info-row:last-child {
-        border-bottom: none;
-      }
-
-      .info-icon {
-        width: 24px;
-        height: 24px;
-        border-radius: 999px;
-        background: #1e293b;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-      }
-
-      .info-label {
-        font-size: 11px;
-        color: #64748b;
-      }
-
-      .info-value {
-        font-size: 15px;
-      }
-
-      .btn-cv {
-        margin-top: 18px;
-        width: 100%;
-        border-radius: 999px;
-        padding: 10px 0;
-        background: #0ea5e9;
-        color: #f9fafb;
-        font-size: 14px;
-        font-weight: 600;
-        text-decoration: none;
-        display: flex;
-        justify-content: center;
-        gap: 6px;
-      }
-
-      .btn-cv:hover {
-        background: #0284c7;
-      }
-
-      /* ABOUT & PORTFOLIO CARD */
-      .content-card {
-        /*margin-top: 32px;*/
-        background: #020617;
-        border-radius: 32px;
-        padding: 28px 28px;
-        border: 1px solid rgba(148, 163, 184, 0.2);
-        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
-      }
-
-      .content-card-inner{
-        max-width: 900px;
-        margin: 0 auto;
-      }
-
-      .content-card h2 {
-        font-size: 26px;
-        margin-bottom: 10px;
-      }
-
-      .content-card p {
-        font-size: 14px;
-        color: #cbd5e1;
-        line-height: 1.7;
-      }
-
-      .portfolio-title {
-        margin-top: 26px;
-        font-size: 18px;
-        font-weight: 600;
-      }
-
-      .portfolio-grid {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 15px;
-        justify-content: center;
-        margin-top: 16px;
-
-        /*display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 14px;
-        margin-top: 16px;*/
-
-      }
-
-      .portfolio-item {
-        background: #0f172a;
-        border-radius: 20px;
-        border: 1px solid #1e293b;
-        padding: 16px;
-
-        flex: 0 1 calc(33.333% - 14px);
-        max-width: 330px;
-      }
-
-      .portfolio-item:hover {
-        transform: scale(1.02);
-        border-color: #334155;
-      }
-
-      .portfolio-item {
-        position: relative;
-        overflow: hidden;
-      }
-      
-      .portfolio-content {
-        position: relative;
-        z-index: 2; /* teks di atas */
-      }
-      
-      .portfolio-icon-bg {
-        position: absolute;
-        top: 50%;
-        right: -40px;
-        transform: translateY(-50%);
-        width: 180px;
-        height: 180px;
-        opacity: 0.07; 
-        z-index: 0; 
-        pointer-events: none;
-      }
-      
-      .portfolio-icon-bg svg {
-        width: 100%;
-        height: 100%;
-      }
-
-
-      .portfolio-name {
-        font-size: 15px;
-        font-weight: 600;
-        margin-bottom: 6px;
-      }
-
-      .portfolio-desc {
-        font-size: 13px;
-        color: #94a3b8;
-        line-height: 1.5;
-      }
-
-      .portfolio-link {
-        margin-top: 12px;
-        font-size: 13px;
-      }
-
-      .portfolio-link a {
-        color: #38bdf8;
-        text-decoration: none;
-      }
-
-      .portfolio-link a:hover {
-        text-decoration: underline;
-      }
-
-      footer {
-        margin-top: 18px;
-        text-align: center;
-        color: #64748b;
-        font-size: 12px;
-      }
-
-      /* === RESPONSIF === */
-      @media (max-width: 768px) {
-        .portfolio-item {
-          flex: 100%;
-        }
-
-        .profile-card,
-        .content-card {
-          border-radius: 24px;
-          padding: 22px 22px;
-        }
-
-        .portfolio-grid {
-          grid-template-columns: 1fr;
-        }
-      }
-
-      @media (max-width: 900px) {
-        .portfolio-item{
-          flex: 0 1 calc(50% - 140x);
-        }
-     }
-
-      /* === LAYOUT KHUSUS DESKTOP (ABOUT & PROFILE SEBELAHAN) === */
-      @media (min-width: 1024px) {
-        .main-layout {
-          flex-direction: row;          /* profil & about sejajar */
-          align-items: flex-start;          /* center = About Me tepat di tengah vertikal */
-          justify-content: center;      /* blok tengah horisontal */
-          gap: 20px;
-        }
-
-        .profile-wrapper {
-          justify-content: flex-start;
-          flex: 1;
-        }
-
-        .content-card {
-          flex: 1.5;
-        }
-      }
-    </style>
+    <meta
+      name="description"
+      content="Portofolio Radika Trimo Turjayanto – Mahasiswa Ilmu Komputer Universitas Lampung, asisten praktikum, videografer, dan content creator."
+    />
+    <meta property="og:title" content="T. Radika – Portfolio" />
+    <meta
+      property="og:description"
+      content="Mahasiswa Ilmu Komputer yang membangun antarmuka web modern, eksperimen algoritma, serta karya fotografi dan videografi."
+    />
+    <meta property="og:type" content="website" />
+    <link
+      href="https://api.fontshare.com/css?f=general-sans&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/home.css" />
+    <script src="assets/js/main.js" defer></script>
   </head>
 
   <body>
     <div class="page">
       <div class="main-layout">
         <!-- PROFILE -->
-        <section class="profile-wrapper">
+        <aside class="profile-wrapper">
           <div class="profile-card">
             <div class="photo-wrap">
               <img src="assets/img/profile.png" alt="Foto Radika" />
             </div>
 
-            <!--<div class="name-row">
-              <span class="name-text">Radika Trimo Turjayanto</span>
-              <span class="badge-circle" aria-label="Verified" title="Verified profile">
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <!-- ikon check sederhana 
-                  <path
-                    d="M9 16.2 4.8 12l1.4-1.4 2.8 2.8 6.8-6.8L17.2 8z"
-                    fill="#38bdf8"
-                  />
-                </svg>
-              </span>
-            </div>
-
-
-            <p class="role">
-              I'm a <span id="role-text"></span><span class="cursor">|</span>
-            </p>-->
-
             <div class="name-display">
               <span class="name-text">Radika Trimo Turjayanto</span>
-              <span class="verify-badge">
-                <svg width="800px" height="800px" viewBox="0 0 24 24" fill="#1DA1F2" xmlns="http://www.w3.org/2000/svg">
-<path d="M11.5283 1.5999C11.7686 1.29437 12.2314 1.29437 12.4717 1.5999L14.2805 3.90051C14.4309 4.09173 14.6818 4.17325 14.9158 4.10693L17.7314 3.3089C18.1054 3.20292 18.4799 3.475 18.4946 3.86338L18.6057 6.78783C18.615 7.03089 18.77 7.24433 18.9984 7.32823L21.7453 8.33761C22.1101 8.47166 22.2532 8.91189 22.0368 9.23478L20.4078 11.666C20.2724 11.8681 20.2724 12.1319 20.4078 12.334L22.0368 14.7652C22.2532 15.0881 22.1101 15.5283 21.7453 15.6624L18.9984 16.6718C18.77 16.7557 18.615 16.9691 18.6057 17.2122L18.4946 20.1366C18.4799 20.525 18.1054 20.7971 17.7314 20.6911L14.9158 19.8931C14.6818 19.8267 14.4309 19.9083 14.2805 20.0995L12.4717 22.4001C12.2314 22.7056 11.7686 22.7056 11.5283 22.4001L9.71949 20.0995C9.56915 19.9083 9.31823 19.8267 9.08421 19.8931L6.26856 20.6911C5.89463 20.7971 5.52014 20.525 5.50539 20.1366L5.39427 17.2122C5.38503 16.9691 5.22996 16.7557 5.00164 16.6718L2.25467 15.6624C1.88986 15.5283 1.74682 15.0881 1.96317 14.7652L3.59221 12.334C3.72761 12.1319 3.72761 11.8681 3.59221 11.666L1.96317 9.23478C1.74682 8.91189 1.88986 8.47166 2.25467 8.33761L5.00165 7.32823C5.22996 7.24433 5.38503 7.03089 5.39427 6.78783L5.50539 3.86338C5.52014 3.475 5.89463 3.20292 6.26857 3.3089L9.08421 4.10693C9.31823 4.17325 9.56915 4.09173 9.71949 3.90051L11.5283 1.5999Z" stroke="#1DA1F2" stroke-width="1.5"/>
-<path d="M9 12L11 14L15 10" stroke="#FFFFFF" stroke-width="2" stroke-linecap="square" stroke-linejoin="square"/>
-</svg>
-              </span>
             </div>
 
             <div class="role-box">
               <span>I'm a </span><span id="role-text"></span><span class="cursor">|</span>
             </div>
 
-
             <div class="socials">
-              <!-- Instagram -->
-              <a class="social-btn" href="https://instagram.com/radikatrimo" target="_blank">
-                <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" fill="#ffffff" viewBox="0 0 512 512"><path d="M349.33,69.33a93.62,93.62,0,0,1,93.34,93.34V349.33a93.62,93.62,0,0,1-93.34,93.34H162.67a93.62,93.62,0,0,1-93.34-93.34V162.67a93.62,93.62,0,0,1,93.34-93.34H349.33m0-37.33H162.67C90.8,32,32,90.8,32,162.67V349.33C32,421.2,90.8,480,162.67,480H349.33C421.2,480,480,421.2,480,349.33V162.67C480,90.8,421.2,32,349.33,32Z"/><path d="M377.33,162.67a28,28,0,1,1,28-28A27.94,27.94,0,0,1,377.33,162.67Z"/><path d="M256,181.33A74.67,74.67,0,1,1,181.33,256,74.75,74.75,0,0,1,256,181.33M256,144A112,112,0,1,0,368,256,112,112,0,0,0,256,144Z"/></svg>
+              <a class="social-btn" href="https://instagram.com/radikatrimo" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="#ffffff" viewBox="0 0 512 512" aria-hidden="true"><path d="M349.33,69.33a93.62,93.62,0,0,1,93.34,93.34V349.33a93.62,93.62,0,0,1-93.34,93.34H162.67a93.62,93.62,0,0,1-93.34-93.34V162.67a93.62,93.62,0,0,1,93.34-93.34H349.33m0-37.33H162.67C90.8,32,32,90.8,32,162.67V349.33C32,421.2,90.8,480,162.67,480H349.33C421.2,480,480,421.2,480,349.33V162.67C480,90.8,421.2,32,349.33,32Z"/><path d="M377.33,162.67a28,28,0,1,1,28-28A27.94,27.94,0,0,1,377.33,162.67Z"/><path d="M256,181.33A74.67,74.67,0,1,1,181.33,256,74.75,74.75,0,0,1,256,181.33M256,144A112,112,0,1,0,368,256,112,112,0,0,0,256,144Z"/></svg>
               </a>
 
-              <!-- YouTube -->
-              <a class="social-btn" href="https://youtube.com/@KET_ID" target="_blank">
-                <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" fill="#ffffff" viewBox="0 0 512 512"><path d="M508.64,148.79c0-45-33.1-81.2-74-81.2C379.24,65,322.74,64,265,64H247c-57.6,0-114.2,1-169.6,3.6-40.8,0-73.9,36.4-73.9,81.4C1,184.59-.06,220.19,0,255.79q-.15,53.4,3.4,106.9c0,45,33.1,81.5,73.9,81.5,58.2,2.7,117.9,3.9,178.6,3.8q91.2.3,178.6-3.8c40.9,0,74-36.5,74-81.5,2.4-35.7,3.5-71.3,3.4-107Q512.24,202.29,508.64,148.79ZM207,353.89V157.39l145,98.2Z"/></svg>
+              <a class="social-btn" href="https://youtube.com/@KET_ID" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="#ffffff" viewBox="0 0 512 512" aria-hidden="true"><path d="M508.64,148.79c0-45-33.1-81.2-74-81.2C379.24,65,322.74,64,265,64H247c-57.6,0-114.2,1-169.6,3.6-40.8,0-73.9,36.4-73.9,81.4C1,184.59-.06,220.19,0,255.79q-.15,53.4,3.4,106.9c0,45,33.1,81.5,73.9,81.5,58.2,2.7,117.9,3.9,178.6,3.8q91.2.3,178.6-3.8c40.9,0,74-36.5,74-81.5,2.4-35.7,3.5-71.3,3.4-107Q512.24,202.29,508.64,148.79ZM207,353.89V157.39l145,98.2Z"/></svg>
               </a>
 
-              <!-- LinkedIn -->
-              <a class="social-btn" href="https://linkedin.com/radikatrimo" target="_blank">
-                <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" fill="#ffffff" viewBox="0 0 512 512"><path d="M444.17,32H70.28C49.85,32,32,46.7,32,66.89V441.61C32,461.91,49.85,480,70.28,480H444.06C464.6,480,480,461.79,480,441.61V66.89C480.12,46.7,464.6,32,444.17,32ZM170.87,405.43H106.69V205.88h64.18ZM141,175.54h-.46c-20.54,0-33.84-15.29-33.84-34.43,0-19.49,13.65-34.42,34.65-34.42s33.85,14.82,34.31,34.42C175.65,160.25,162.35,175.54,141,175.54ZM405.43,405.43H341.25V296.32c0-26.14-9.34-44-32.56-44-17.74,0-28.24,12-32.91,23.69-1.75,4.2-2.22,9.92-2.22,15.76V405.43H209.38V205.88h64.18v27.77c9.34-13.3,23.93-32.44,57.88-32.44,42.13,0,74,27.77,74,87.64Z"/></svg>
+              <a class="social-btn" href="https://www.linkedin.com/in/radikatrimo" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="#ffffff" viewBox="0 0 512 512" aria-hidden="true"><path d="M444.17,32H70.28C49.85,32,32,46.7,32,66.89V441.61C32,461.91,49.85,480,70.28,480H444.06C464.6,480,480,461.79,480,441.61V66.89C480.12,46.7,464.6,32,444.17,32ZM170.87,405.43H106.69V205.88h64.18ZM141,175.54h-.46c-20.54,0-33.84-15.29-33.84-34.43,0-19.49,13.65-34.42,34.65-34.42s33.85,14.82,34.31,34.42C175.65,160.25,162.35,175.54,141,175.54ZM405.43,405.43H341.25V296.32c0-26.14-9.34-44-32.56-44-17.74,0-28.24,12-32.91,23.69-1.75,4.2-2.22,9.92-2.22,15.76V405.43H209.38V205.88h64.18v27.77c9.34-13.3,23.93-32.44,57.88-32.44,42.13,0,74,27.77,74,87.64Z"/></svg>
               </a>
 
-              <!-- Twitter / X -->
-              <!--<a class="social-btn" href="https://twitter.com/" target="_blank">
-                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#ffffff" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M9.33349 6.92867L14.5459 1H13.3109L8.78291 6.14671L5.16908 1H1L6.46604 8.78342L1 15H2.235L7.01369 9.56363L10.8309 15H15L9.33349 6.92867ZM7.64142 8.85175L7.08675 8.07621L2.68037 1.91103H4.57759L8.13472 6.88838L8.68705 7.66391L13.3103 14.1334H11.4131L7.64142 8.85175Z" fill="black"/>
-                </svg>
-              </a>-->
-
-              <!-- GitHub -->
-              <a class="social-btn" href="https://github.com/rddikaa" target="_blank">
-                <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="#ffffff"><path d="M256,32C132.3,32,32,134.9,32,261.7c0,101.5,64.2,187.5,153.2,217.9a17.56,17.56,0,0,0,3.8.4c8.3,0,11.5-6.1,11.5-11.4,0-5.5-.2-19.9-.3-39.1a102.4,102.4,0,0,1-22.6,2.7c-43.1,0-52.9-33.5-52.9-33.5-10.2-26.5-24.9-33.6-24.9-33.6-19.5-13.7-.1-14.1,1.4-14.1h.1c22.5,2,34.3,23.8,34.3,23.8,11.2,19.6,26.2,25.1,39.6,25.1a63,63,0,0,0,25.6-6c2-14.8,7.8-24.9,14.2-30.7-49.7-5.8-102-25.5-102-113.5,0-25.1,8.7-45.6,23-61.6-2.3-5.8-10-29.2,2.2-60.8a18.64,18.64,0,0,1,5-.5c8.1,0,26.4,3.1,56.6,24.1a208.21,208.21,0,0,1,112.2,0c30.2-21,48.5-24.1,56.6-24.1a18.64,18.64,0,0,1,5,.5c12.2,31.6,4.5,55,2.2,60.8,14.3,16.1,23,36.6,23,61.6,0,88.2-52.4,107.6-102.3,113.3,8,7.1,15.2,21.1,15.2,42.5,0,30.7-.3,55.5-.3,63,0,5.4,3.1,11.5,11.4,11.5a19.35,19.35,0,0,0,4-.4C415.9,449.2,480,363.1,480,261.7,480,134.9,379.7,32,256,32Z"/></svg>
+              <a class="social-btn" href="https://github.com/rddikaa" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="#ffffff" aria-hidden="true"><path d="M256,32C132.3,32,32,134.9,32,261.7c0,101.5,64.2,187.5,153.2,217.9a17.56,17.56,0,0,0,3.8.4c8.3,0,11.5-6.1,11.5-11.4,0-5.5-.2-19.9-.3-39.1a102.4,102.4,0,0,1-22.6,2.7c-43.1,0-52.9-33.5-52.9-33.5-10.2-26.5-24.9-33.6-24.9-33.6-19.5-13.7-.1-14.1,1.4-14.1h.1c22.5,2,34.3,23.8,34.3,23.8,11.2,19.6,26.2,25.1,39.6,25.1a63,63,0,0,0,25.6-6c2-14.8,7.8-24.9,14.2-30.7-49.7-5.8-102-25.5-102-113.5,0-25.1,8.7-45.6,23-61.6-2.3-5.8-10-29.2,2.2-60.8a18.64,18.64,0,0,1,5-.5c8.1,0,26.4,3.1,56.6,24.1a208.21,208.21,0,0,1,112.2,0c30.2-21,48.5-24.1,56.6-24.1a18.64,18.64,0,0,1,5,.5c12.2,31.6,4.5,55,2.2,60.8,14.3,16.1,23,36.6,23,61.6,0,88.2-52.4,107.6-102.3,113.3,8,7.1,15.2,21.1,15.2,42.5,0,30.7-.3,55.5-.3,63,0,5.4,3.1,11.5,11.4,11.5a19.35,19.35,0,0,0,4-.4C415.9,449.2,480,363.1,480,261.7,480,134.9,379.7,32,256,32Z"/></svg>
               </a>
-
-              <!-- TikTok -->
-              <!--<a class="social-btn" href="https://tiktok.com/" target="_blank">
-                <svg id="icons" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="#ffffff"><path d="M412.19,118.66a109.27,109.27,0,0,1-9.45-5.5,132.87,132.87,0,0,1-24.27-20.62c-18.1-20.71-24.86-41.72-27.35-56.43h.1C349.14,23.9,350,16,350.13,16H267.69V334.78c0,4.28,0,8.51-.18,12.69,0,.52-.05,1-.08,1.56,0,.23,0,.47-.05.71,0,.06,0,.12,0,.18a70,70,0,0,1-35.22,55.56,68.8,68.8,0,0,1-34.11,9c-38.41,0-69.54-31.32-69.54-70s31.13-70,69.54-70a68.9,68.9,0,0,1,21.41,3.39l.1-83.94a153.14,153.14,0,0,0-118,34.52,161.79,161.79,0,0,0-35.3,43.53c-3.48,6-16.61,30.11-18.2,69.24-1,22.21,5.67,45.22,8.85,54.73v.2c2,5.6,9.75,24.71,22.38,40.82A167.53,167.53,0,0,0,115,470.66v-.2l.2.2C155.11,497.78,199.36,496,199.36,496c7.66-.31,33.32,0,62.46-13.81,32.32-15.31,50.72-38.12,50.72-38.12a158.46,158.46,0,0,0,27.64-45.93c7.46-19.61,9.95-43.13,9.95-52.53V176.49c1,.6,14.32,9.41,14.32,9.41s19.19,12.3,49.13,20.31c21.48,5.7,50.42,6.9,50.42,6.9V131.27C453.86,132.37,433.27,129.17,412.19,118.66Z"/></svg>
-              </a>-->
             </div>
 
             <div class="info-card">
               <div class="info-row">
-                <div class="info-icon">📞</div>
-                <div>
-                  <div class="info-label">Phone</div>
-                  <div class="info-value">+62 815 5000 916</div>
-                </div>
-              </div>
-              <div class="info-row">
-                <div class="info-icon">📧</div>
+                <div class="info-icon" aria-hidden="true">📧</div>
                 <div>
                   <div class="info-label">Email</div>
                   <div class="info-value">
@@ -548,7 +70,7 @@
                 </div>
               </div>
               <div class="info-row">
-                <div class="info-icon">📍</div>
+                <div class="info-icon" aria-hidden="true">📍</div>
                 <div>
                   <div class="info-label">Location</div>
                   <div class="info-value">Lampung, Indonesia</div>
@@ -556,292 +78,198 @@
               </div>
             </div>
 
-            <a href="#" class="btn-cv">⬇ Download CV</a>
+            <a href="assets/docs/cv-radika.pdf" class="btn-cv" download>⬇ Download CV</a>
           </div>
-        </section>
+        </aside>
 
-        <!-- ABOUT -->
-        <section class="content-card">
+        <!-- KONTEN UTAMA -->
+        <main class="content-card">
           <div class="content-card-inner">
-          <h2>About Me</h2>
-          <p>
-            I'm a Computer Science student who enjoys building clean, modern web interfaces and exploring how technology can solve real problems.
-            I'm also a content creator with a passion for photography and videography, and I love capturing moments as creatively as I build projects.
-          </p>
+            <!-- ABOUT -->
+            <section>
+              <h1 class="about-title">About Me</h1>
+              <p>
+                I'm a Computer Science student who enjoys building clean, modern web interfaces and exploring how technology can solve real problems.
+                I'm also a content creator with a passion for photography and videography, and I love capturing moments as creatively as I build projects.
+              </p>
+            </section>
 
-          <!-- == skill == -->
-          <section class="skills-block">
-            <h2 class="skills-title">Skills</h2>
+            <!-- EXPERIENCE -->
+            <section class="section-block" id="experience">
+              <h2 class="section-title">Experience</h2>
+              <div class="timeline">
+                <article class="timeline-item">
+                  <div class="timeline-header">
+                    <h3 class="timeline-role">Asisten Praktikum – Pengenalan Pemrograman</h3>
+                    <span class="timeline-period">2026</span>
+                  </div>
+                  <div class="timeline-org">Universitas Lampung (Unila)</div>
+                  <p class="timeline-desc">
+                    Mengevaluasi dan menilai tugas praktikum mahasiswa, mencakup penyusunan flowchart, kerapian format kode, dan penjelasan program.
+                  </p>
+                  <div class="timeline-tags">
+                    <span class="tag">Code Review</span>
+                    <span class="tag">Flowchart</span>
+                    <span class="tag">Evaluasi Tugas</span>
+                  </div>
+                </article>
 
-            <div class="skill-row" data-percent="85">
-              <div class="skill-top">
-                <span class="skill-name">HTML & CSS</span>
-                <span class="skill-value">0%</span>
-              </div>
-              <div class="skill-bar">
-                <div class="skill-bar-fill"></div>
-              </div>
-            </div>
+                <article class="timeline-item">
+                  <div class="timeline-header">
+                    <h3 class="timeline-role">UI/UX Redesign Team Member</h3>
+                    <span class="timeline-period">Nov – Des 2026</span>
+                  </div>
+                  <div class="timeline-org">UKM Rakanila (ukmrakanila.com) · Proyek IMK Kelompok 5B</div>
+                  <p class="timeline-desc">
+                    Berkolaborasi dalam tim beranggotakan 4 orang untuk merancang ulang antarmuka website melalui wawancara stakeholder, user persona, skenario pengguna, hingga storyboard di Figma.
+                  </p>
+                  <div class="timeline-tags">
+                    <span class="tag">UI/UX</span>
+                    <span class="tag">Figma</span>
+                    <span class="tag">User Research</span>
+                  </div>
+                </article>
 
-            <div class="skill-row" data-percent="90">
-              <div class="skill-top">
-                <span class="skill-name">C++</span>
-                <span class="skill-value">0%</span>
+                <article class="timeline-item">
+                  <div class="timeline-header">
+                    <h3 class="timeline-role">Content Creator &amp; Videographer</h3>
+                    <span class="timeline-period">2026 – Sekarang</span>
+                  </div>
+                  <div class="timeline-org">YouTube (@KET_ID) &amp; Instagram (@shotgrafi)</div>
+                  <p class="timeline-desc">
+                    Memproduksi video edukasi singkat dari penulisan naskah, voiceover, hingga penyuntingan, serta mengembangkan dokumentasi fotografi dan videografi.
+                  </p>
+                  <div class="timeline-tags">
+                    <span class="tag">Scripting</span>
+                    <span class="tag">Videography</span>
+                    <span class="tag">Video Editing</span>
+                  </div>
+                </article>
               </div>
-              <div class="skill-bar">
-                <div class="skill-bar-fill"></div>
-              </div>
-            </div>
+            </section>
 
-            <div class="skill-row" data-percent="70">
-              <div class="skill-top">
-                <span class="skill-name">SQL</span>
-                <span class="skill-value">0%</span>
-              </div>
-              <div class="skill-bar">
-                <div class="skill-bar-fill"></div>
-              </div>
-            </div>
+            <!-- SKILLS -->
+            <section class="section-block" id="skills">
+              <h2 class="section-title">Skills</h2>
 
-            <div class="skill-row" data-percent=87">
-              <div class="skill-top">
-                <span class="skill-name">Videography</span>
-                <span class="skill-value">0%</span>
-              </div>
-              <div class="skill-bar">
-                <div class="skill-bar-fill"></div>
-              </div>
-            </div>
-
-            <div class="skill-row" data-percent=80">
-              <div class="skill-top">
-                <span class="skill-name">Video Editing</span>
-                <span class="skill-value">0%</span>
-              </div>
-              <div class="skill-bar">
-                <div class="skill-bar-fill"></div>
-              </div>
-            </div>
-          </section>
-
-
-
-          <h2 class="portfolio-title">My Portfolio</h2>
-
-          <div class="portfolio-grid">
-            <div class="portfolio-item">
-              <div class="portfolio-icon-bg">
-                <svg version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" 
-                  viewBox="0 0 58 58" xml:space="preserve">
-                <path style="fill:#556080;" d="M45,15.5l-4-10H17l-4,10H3.799C1.701,15.5,0,17.201,0,19.299v29.368C0,50.784,1.716,52.5,3.833,52.5
-                  h50.333c2.117,0,3.833-1.716,3.833-3.833V19.299c0-2.098-1.701-3.799-3.799-3.799H45z"/>
-                <circle style="fill:#424A60;stroke:#2B313D;stroke-width:2;stroke-linecap:round;stroke-miterlimit:10;" cx="29" cy="31.5" r="17"/>
-                <circle style="fill:#7383BF;" cx="29" cy="31.5" r="11"/>
-                <rect x="6" y="10.5" style="fill:#38454F;" width="4" height="5"/>
-                <circle style="fill:#EFCE4A;" cx="51" cy="22.5" r="3"/>
-                <path style="fill:#879AD8;" d="M32,31.5c0,3.595,1.418,6.778,3.6,8.785c2.667-2.007,4.4-5.19,4.4-8.785s-1.733-6.778-4.4-8.785
-                  C33.418,24.722,32,27.905,32,31.5z"/>
-                <path style="fill:#879AD8;" d="M18,31.5c0,3.595,1.733,6.778,4.4,8.785c2.182-2.007,3.6-5.19,3.6-8.785s-1.418-6.778-3.6-8.785
-                  C19.733,24.722,18,27.905,18,31.5z"/>
-                <path style="fill:#556080;" d="M29,43.5c-6.617,0-12-5.383-12-12s5.383-12,12-12s12,5.383,12,12S35.617,43.5,29,43.5z M29,21.5
-                  c-5.514,0-10,4.486-10,10s4.486,10,10,10s10-4.486,10-10S34.514,21.5,29,21.5z"/>
-                <circle style="fill:#4674E8;" cx="30.5" cy="28" r="3.5"/>
-                <circle style="fill:#BF4D90;" cx="28" cy="29.5" r="2"/>
-                <circle style="fill:#BCCEF7;" cx="25" cy="27.5" r="2"/>
-                </svg>
-              </div>
-              <div class="portfolio-content">
-                <div class="portfolio-name">Videography</div>
-                <div class="portfolio-desc">
-                  Mengabadikan momen di event kampus dan organisasi.
+              <div class="skills-groups">
+                <div class="skill-group">
+                  <h3 class="skill-group-title">Programming &amp; Web</h3>
+                  <ul class="skill-chips">
+                    <li class="skill-chip">C++</li>
+                    <li class="skill-chip">Python</li>
+                    <li class="skill-chip">HTML &amp; CSS</li>
+                    <li class="skill-chip">SQL</li>
+                  </ul>
                 </div>
-                <div class="portfolio-link"><a href="/videography.html">Go to Check →</a></div>
-              </div>
-            </div>
 
-            <div class="portfolio-item">
-              <div class="portfolio-icon-bg">
-                <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
-                	 width="306px" height="344.35px" viewBox="0 0 306 344.35" enable-background="new 0 0 306 344.35" xml:space="preserve">
-                <path fill="#00599C" d="M302.107,258.262c2.401-4.159,3.893-8.845,3.893-13.053V99.14c0-4.208-1.49-8.893-3.892-13.052L153,172.175
-                	L302.107,258.262z"/>
-                <path fill="#004482" d="M166.25,341.193l126.5-73.034c3.644-2.104,6.956-5.737,9.357-9.897L153,172.175L3.893,258.263
-                	c2.401,4.159,5.714,7.793,9.357,9.896l126.5,73.034C147.037,345.401,158.963,345.401,166.25,341.193z"/>
-                <path fill="#659AD2" d="M302.108,86.087c-2.402-4.16-5.715-7.793-9.358-9.897L166.25,3.156c-7.287-4.208-19.213-4.208-26.5,0
-                	L13.25,76.19C5.962,80.397,0,90.725,0,99.14v146.069c0,4.208,1.491,8.894,3.893,13.053L153,172.175L302.108,86.087z"/>
-                <g>
-                	<path fill="#FFFFFF" d="M153,274.175c-56.243,0-102-45.757-102-102s45.757-102,102-102c36.292,0,70.139,19.53,88.331,50.968
-                		l-44.143,25.544c-9.105-15.736-26.038-25.512-44.188-25.512c-28.122,0-51,22.878-51,51c0,28.121,22.878,51,51,51
-                		c18.152,0,35.085-9.776,44.191-25.515l44.143,25.543C223.142,254.644,189.294,274.175,153,274.175z"/>
-                </g>
-                <g>
-                	<polygon fill="#FFFFFF" points="255,166.508 243.666,166.508 243.666,155.175 232.334,155.175 232.334,166.508 221,166.508 
-                		221,177.841 232.334,177.841 232.334,189.175 243.666,189.175 243.666,177.841 255,177.841 	"/>
-                </g>
-                <g>
-                	<polygon fill="#FFFFFF" points="297.5,166.508 286.166,166.508 286.166,155.175 274.834,155.175 274.834,166.508 263.5,166.508 
-                		263.5,177.841 274.834,177.841 274.834,189.175 286.166,189.175 286.166,177.841 297.5,177.841 	"/>
-                </g>
-                </svg>
-              </div>
-              
-              <div class="portfolio-content">
-                <div class="portfolio-name">Basic C++ Projects</div>
-                <div class="portfolio-desc">
-                  Membangun landing page, portfolio, UI, dan mini projects.
+                <div class="skill-group">
+                  <h3 class="skill-group-title">Tools &amp; Workflow</h3>
+                  <ul class="skill-chips">
+                    <li class="skill-chip">Git &amp; GitHub</li>
+                    <li class="skill-chip">Figma</li>
+                    <li class="skill-chip">Ubuntu Linux</li>
+                  </ul>
                 </div>
-                <div class="portfolio-link"><a href="#">Go to Check →</a></div>
-              </div>
-            </div>
 
-            <div class="portfolio-item">
-              <div class="portfolio-icon-bg">
-                <svg width="800px" height="800px" viewBox="-8.78 0 70 70" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg">
-                  <metadata>
-                      <rdf:RDF>
-                          <cc:Work>
-                              <dc:subject>
-                                  Data
-                              </dc:subject>
-                              <dc:identifier>
-                                  sql-database-generic
-                              </dc:identifier>
-                              <dc:title>
-                                  SQL Database (Generic)
-                              </dc:title>
-                              <dc:format>
-                                  image/svg+xml
-                              </dc:format>
-                              <dc:publisher>
-                                  Amido Limited
-                              </dc:publisher>
-                              <dc:creator>
-                                  Richard Slater
-                              </dc:creator>
-                              <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-                          </cc:Work>
-                      </rdf:RDF>
-                  </metadata>
-                  <path d="m 852.97077,1013.9363 c -6.55238,-0.4723 -13.02857,-2.1216 -17.00034,-4.3296 -2.26232,-1.2576 -3.98589,-2.8032 -4.66223,-4.1807 l -0.4024,-0.8196 0,-25.70807 0,-25.7081 0.31843,-0.6465 c 1.42297,-2.889 5.96432,-5.4935 12.30378,-7.0562 2.15195,-0.5305 5.2586,-1.0588 7.79304,-1.3252 2.58797,-0.2721 9.44765,-0.2307 12.02919,0.073 6.86123,0.8061 12.69967,2.6108 16.29768,5.0377 1.38756,0.9359 2.81137,2.4334 3.29371,3.4642 l 0.41358,0.8838 -0.0354,25.6303 -0.0354,25.63047 -0.33195,0.6744 c -0.18257,0.3709 -0.73406,1.1007 -1.22553,1.6216 -2.99181,3.1715 -9.40919,5.5176 -17.8267,6.5172 -1.71567,0.2038 -9.16916,0.3686 -10.92937,0.2417 z m 12.07501,-22.02839 c -0.0252,-0.0657 -1.00472,-0.93831 -2.17671,-1.93922 -1.17199,-1.00091 -2.18138,-1.86687 -2.24309,-1.92436 -0.0617,-0.0575 0.15481,-0.26106 0.48117,-0.45237 0.32635,-0.19131 0.95163,-0.7235 1.3895,-1.18265 1.2805,-1.34272 1.88466,-3.00131 1.88466,-5.17388 0,-2.1388 -0.65162,-3.8645 -1.95671,-5.1818 -1.31533,-1.3278 -2.82554,-1.8983 -5.02486,-1.8983 -3.39007,0 -5.99368,1.9781 -6.82468,5.1851 -0.28586,1.1031 -0.28432,3.33211 0.003,4.31023 0.74941,2.55136 2.79044,4.40434 5.33062,4.83946 0.8596,0.14724 0.97605,0.21071 1.5621,0.85144 0.34829,0.38078 1.06301,1.14085 1.58827,1.68904 l 0.95501,0.9967 2.53878,0 c 1.39633,0 2.51816,-0.0537 2.49296,-0.11939 z m -8.70653,-7.10848 c -0.61119,-0.31868 -0.84225,-0.56599 -1.19079,-1.27453 -0.26919,-0.54724 -0.31522,-0.85851 -0.31824,-2.15197 -0.003,-1.3143 0.0388,-1.5983 0.31987,-2.169 0.45985,-0.9339 1.09355,-1.376 2.07384,-1.4469 1.36454,-0.099 2.15217,0.5707 2.56498,2.1801 0.50612,1.97321 -0.0504,4.07107 -1.26471,4.76729 -0.63707,0.36527 -1.58737,0.40659 -2.18495,0.095 z m -11.25315,3.66269 c 2.66179,-0.5048 4.1728,-2.0528 4.1728,-4.27495 0,-1.97137 -0.97548,-3.12004 -3.6716,-4.32364 -1.54338,-0.689 -2.10241,-1.1215 -2.10241,-1.6268 0,-0.4188 0.53052,-0.8777 1.14813,-0.993 0.60302,-0.1126 2.20237,0.1652 3.14683,0.5467 l 0.79167,0.3198 0,-1.7524 0,-1.7525 -0.85923,-0.1906 c -0.53103,-0.1178 -1.64689,-0.1885 -2.92137,-0.1849 -1.80528,0 -2.15881,0.044 -2.83818,0.3138 -1.98445,0.7878 -2.92613,2.1298 -2.91107,4.1485 0.0141,1.8898 1.01108,3.06864 3.49227,4.12912 1.46399,0.62572 2.05076,1.10218 2.05076,1.66522 0,1.1965 -1.99362,1.34375 -4.10437,0.30315 -0.57805,-0.28498 -1.09739,-0.54137 -1.1541,-0.56976 -0.0567,-0.0284 -0.10311,0.79023 -0.10311,1.81917 0,1.86239 0.002,1.87137 0.33919,1.99974 1.26979,0.48278 4.07626,0.69787 5.52379,0.42335 z m 30.4308,-1.72766 0,-1.58098 -2.40584,0 -2.40583,0 0,-5.43035 0,-5.4303 -2.13089,0 -2.13088,0 0,7.0113 0,7.01131 4.53672,0 4.53672,0 0,-1.58098 z m -14.84745,-27.70503 c 4.23447,-0.2937 7.4086,-0.8482 10.20178,-1.7821 2.78264,-0.9304 4.42643,-2.0562 4.79413,-3.2834 0.14166,-0.4729 0.13146,-0.6523 -0.0665,-1.1708 -0.88775,-2.3245 -5.84694,-4.1104 -13.42493,-4.8345 -3.24154,-0.3098 -9.13671,-0.2094 -12.22745,0.2081 -4.71604,0.6372 -8.54333,1.8208 -10.2451,3.1683 -3.44251,2.726 0.19793,5.7242 8.66397,7.1354 3.67084,0.6119 8.42674,0.828 12.30414,0.559 z" fill="#00bcf2" transform="translate(-830.906 -943.981)"/>
-              </svg>
-              </div>
-              
-              <div class="portfolio-content">
-                <div class="portfolio-name">Web Development</div>
-                <div class="portfolio-desc">
-                  Membangun landing page, portfolio, UI, dan mini projects.
+                <div class="skill-group">
+                  <h3 class="skill-group-title">Creative &amp; Media</h3>
+                  <ul class="skill-chips">
+                    <li class="skill-chip">Videography</li>
+                    <li class="skill-chip">Photography</li>
+                    <li class="skill-chip">Video Editing</li>
+                    <li class="skill-chip">CapCut</li>
+                    <li class="skill-chip">Content Creation</li>
+                  </ul>
                 </div>
-                <div class="portfolio-link"><a href="#">Go to Check →</a></div>
               </div>
-            </div>
+            </section>
+            <!-- PORTFOLIO -->
+            <section class="section-block">
+              <h2 class="section-title">My Portfolio</h2>
 
-            <div class="portfolio-item">
-              <div class="portfolio-icon-bg">
-                <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
-                  <path
-                    d="M13.0164 2C10.8193 2 9.03825 3.72453 9.03825 5.85185V8.51852H15.9235V9.25926H5.97814C3.78107 9.25926 2 10.9838 2 13.1111V18.8889C2 21.0162 3.78107 22.7407 5.97814 22.7407H8.27322V19.4815C8.27322 17.3542 10.0543 15.6296 12.2514 15.6296H19.5956C21.4547 15.6296 22.9617 14.1704 22.9617 12.3704V5.85185C22.9617 3.72453 21.1807 2 18.9836 2H13.0164Z"
-                    fill="#306998"/>
-                  <circle cx="12.0984" cy="5.40741" r="1.333" fill="#ffffff"/>
-                  <path
-                    d="M18.9834 30C21.1805 30 22.9616 28.2755 22.9616 26.1482V23.4815H16.0763V22.7408H26.0217C28.2188 22.7408 29.9998 21.0162 29.9998 18.8889V13.1111C29.9998 10.9838 28.2188 9.25928 26.0217 9.25928H23.7266V12.5185C23.7266 14.6459 21.9455 16.3704 19.7485 16.3704H12.4042C10.5451 16.3704 9.03809 17.8296 9.03809 19.6296V26.1482C9.03809 28.2755 10.8192 30 13.0162 30H18.9834Z"
-                    fill="#FFD43B"/>
-                  <circle cx="19.9015" cy="26.5926" r="1.333" fill="#ffffff"/>
-                </svg>
-              </div>
-              
-              <div class="portfolio-content">
-                <div class="portfolio-name">Algorithms</div>
-                <div class="portfolio-desc">
-                  Kumpulan latihan struktur data & algoritma.
+              <div class="portfolio-grid">
+                <div class="portfolio-item">
+                  <div class="portfolio-icon-bg" aria-hidden="true">
+                    <svg viewBox="0 0 58 58" xmlns="http://www.w3.org/2000/svg">
+                      <path fill="#556080" d="M45,15.5l-4-10H17l-4,10H3.799C1.701,15.5,0,17.201,0,19.299v29.368C0,50.784,1.716,52.5,3.833,52.5h50.333c2.117,0,3.833-1.716,3.833-3.833V19.299c0-2.098-1.701-3.799-3.799-3.799H45z"/>
+                      <circle fill="#424A60" stroke="#2B313D" stroke-width="2" cx="29" cy="31.5" r="17"/>
+                      <circle fill="#7383BF" cx="29" cy="31.5" r="11"/>
+                      <rect x="6" y="10.5" fill="#38454F" width="4" height="5"/>
+                      <circle fill="#EFCE4A" cx="51" cy="22.5" r="3"/>
+                    </svg>
+                  </div>
+                  <div class="portfolio-content">
+                    <div class="portfolio-name">Videography</div>
+                    <div class="portfolio-desc">
+                      Mengabadikan momen di event kampus dan organisasi.
+                    </div>
+                    <div class="portfolio-link">
+                      <a href="pages/videography.html">Go to Check →</a>
+                    </div>
+                  </div>
                 </div>
-                <div class="portfolio-link"><a href="#">Go to Check →</a></div>
+
+                <div class="portfolio-item">
+                  <div class="portfolio-icon-bg" aria-hidden="true">
+                    <svg viewBox="0 0 306 344.35" xmlns="http://www.w3.org/2000/svg">
+                      <path fill="#00599C" d="M302.107,258.262c2.401-4.159,3.893-8.845,3.893-13.053V99.14c0-4.208-1.49-8.893-3.892-13.052L153,172.175L302.107,258.262z"/>
+                      <path fill="#004482" d="M166.25,341.193l126.5-73.034c3.644-2.104,6.956-5.737,9.357-9.897L153,172.175L3.893,258.263c2.401,4.159,5.714,7.793,9.357,9.896l126.5,73.034C147.037,345.401,158.963,345.401,166.25,341.193z"/>
+                      <path fill="#659AD2" d="M302.108,86.087c-2.402-4.16-5.715-7.793-9.358-9.897L166.25,3.156c-7.287-4.208-19.213-4.208-26.5,0L13.25,76.19C5.962,80.397,0,90.725,0,99.14v146.069c0,4.208,1.491,8.894,3.893,13.053L153,172.175L302.108,86.087z"/>
+                      <path fill="#FFFFFF" d="M153,274.175c-56.243,0-102-45.757-102-102s45.757-102,102-102c36.292,0,70.139,19.53,88.331,50.968l-44.143,25.544c-9.105-15.736-26.038-25.512-44.188-25.512c-28.122,0-51,22.878-51,51c0,28.121,22.878,51,51,51c18.152,0,35.085-9.776,44.191-25.515l44.143,25.543C223.142,254.644,189.294,274.175,153,274.175z"/>
+                      <polygon fill="#FFFFFF" points="255,166.508 243.666,166.508 243.666,155.175 232.334,155.175 232.334,166.508 221,166.508 221,177.841 232.334,177.841 232.334,189.175 243.666,189.175 243.666,177.841 255,177.841"/>
+                      <polygon fill="#FFFFFF" points="297.5,166.508 286.166,166.508 286.166,155.175 274.834,155.175 274.834,166.508 263.5,166.508 263.5,177.841 274.834,177.841 274.834,189.175 286.166,189.175 286.166,177.841 297.5,177.841"/>
+                    </svg>
+                  </div>
+                  <div class="portfolio-content">
+                    <div class="portfolio-name">Basic C++ Projects</div>
+                    <div class="portfolio-desc">
+                      Kumpulan program dasar C++, logika pemrograman, dan latihan praktikum.
+                    </div>
+                    <div class="portfolio-link"><a href="#">Go to Check →</a></div>
+                  </div>
+                </div>
+
+                <div class="portfolio-item">
+                  <div class="portfolio-icon-bg" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+                      <polyline points="16 18 22 12 16 6"></polyline>
+                      <polyline points="8 6 2 12 8 18"></polyline>
+                    </svg>
+                  </div>
+                  <div class="portfolio-content">
+                    <div class="portfolio-name">Web Development</div>
+                    <div class="portfolio-desc">
+                      Membangun landing page, portfolio, UI, dan mini projects.
+                    </div>
+                    <div class="portfolio-link"><a href="#">Go to Check →</a></div>
+                  </div>
+                </div>
+
+                <div class="portfolio-item">
+                  <div class="portfolio-icon-bg" aria-hidden="true">
+                    <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M13.0164 2C10.8193 2 9.03825 3.72453 9.03825 5.85185V8.51852H15.9235V9.25926H5.97814C3.78107 9.25926 2 10.9838 2 13.1111V18.8889C2 21.0162 3.78107 22.7407 5.97814 22.7407H8.27322V19.4815C8.27322 17.3542 10.0543 15.6296 12.2514 15.6296H19.5956C21.4547 15.6296 22.9617 14.1704 22.9617 12.3704V5.85185C22.9617 3.72453 21.1807 2 18.9836 2H13.0164Z" fill="#306998"/>
+                      <circle cx="12.0984" cy="5.40741" r="1.333" fill="#ffffff"/>
+                      <path d="M18.9834 30C21.1805 30 22.9616 28.2755 22.9616 26.1482V23.4815H16.0763V22.7408H26.0217C28.2188 22.7408 29.9998 21.0162 29.9998 18.8889V13.1111C29.9998 10.9838 28.2188 9.25928 26.0217 9.25928H23.7266V12.5185C23.7266 14.6459 21.9455 16.3704 19.7485 16.3704H12.4042C10.5451 16.3704 9.03809 17.8296 9.03809 19.6296V26.1482C9.03809 28.2755 10.8192 30 13.0162 30H18.9834Z" fill="#FFD43B"/>
+                      <circle cx="19.9015" cy="26.5926" r="1.333" fill="#ffffff"/>
+                    </svg>
+                  </div>
+                  <div class="portfolio-content">
+                    <div class="portfolio-name">Algorithms</div>
+                    <div class="portfolio-desc">
+                      Kumpulan latihan struktur data &amp; analisis kompleksitas algoritma.
+                    </div>
+                    <div class="portfolio-link"><a href="#">Go to Check →</a></div>
+                  </div>
+                </div>
               </div>
-            </div>
+            </section>
           </div>
-        </div>
-      </section>
+        </main>
       </div>
 
-      <footer>© 2026 · Built with ❤️ and ☕️ · Radika </footer>
+      <footer>© 2026 · Built with ❤️ and ☕️ · Radika</footer>
     </div>
-
-    <script>
-      const roles = [
-        "Computer Science Student",
-        "Videographer",
-        "Content Creater",
-      ];
-
-      const roleText = document.getElementById("role-text");
-      let roleIndex = 0;
-      let charIndex = 0;
-      const typingSpeed = 50;
-      const eraseSpeed = 40;
-      const delayBetween = 1000;
-
-      function type() {
-        const currentRole = roles[roleIndex];
-
-        if (charIndex < currentRole.length) {
-          roleText.textContent = currentRole.substring(0, charIndex + 1);
-          charIndex++;
-          setTimeout(type, typingSpeed);
-        } else {
-          setTimeout(erase, delayBetween);
-        }
-      }
-
-      function erase() {
-        const currentRole = roles[roleIndex];
-
-        if (charIndex > 0) {
-          roleText.textContent = currentRole.substring(0, charIndex - 1);
-          charIndex--;
-          setTimeout(erase, eraseSpeed);
-        } else {
-          roleIndex = (roleIndex + 1) % roles.length;
-          setTimeout(type, 400);
-        }
-      }
-
-      document.addEventListener("DOMContentLoaded", () => {
-        roleText.textContent = "";
-        setTimeout(type, 700);
-      });
-    </script>
-    <script>
-      document.addEventListener("DOMContentLoaded", () => {
-        const rows = document.querySelectorAll(".skill-row");
-
-        rows.forEach((row) => {
-          const target = parseInt(row.dataset.percent, 10);
-
-          // kalau data-percent nggak ada / bukan angka => jangan jalanin animasi
-          if (isNaN(target)) return;
-
-          const fill = row.querySelector(".skill-bar-fill");
-          const valueEl = row.querySelector(".skill-value");
-
-          let current = 0;
-          const duration = 1000; // ms
-          const fps = 60;
-          const intervalTime = 1000 / fps;
-          const step = target / (duration / intervalTime);
-
-          const interval = setInterval(() => {
-            current += step;
-
-            if (current >= target) {
-              current = target;
-              clearInterval(interval);
-            }
-
-            const rounded = Math.round(current);
-            fill.style.width = rounded + "%";
-            valueEl.textContent = rounded + "%";
-          }, intervalTime);
-        });
-      });
-    </script>
   </body>
 </html>
