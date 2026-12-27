@@ -144,8 +144,8 @@ const TRANSLATIONS = {
 };
 
 const ROLE_LISTS = {
-  id: ["Mahasiswa Ilmu Komputer", "Videografer", "Content Creator"],
-  en: ["Computer Science Student", "Videographer", "Content Creator"],
+  id: ["Mahasiswa Ilmu Komputer", "Videografer"],
+  en: ["Computer Science Student", "Videographer"],
 };
 
 function getSavedLang() {

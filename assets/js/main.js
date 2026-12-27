@@ -9,7 +9,6 @@ function initTypingEffect() {
   const roles = [
     "Computer Science Student",
     "Videographer",
-    "Content Creator",
   ];
 
   let roleIndex = 0;
