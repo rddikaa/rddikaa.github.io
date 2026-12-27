@@ -2,7 +2,7 @@
 <html lang="id">
   <head>
     <meta charset="UTF-8" />
-    <title>Videography – Radika</title>
+    <title>Videografi – Radika</title>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
@@ -14,18 +14,39 @@
     />
     <link rel="stylesheet" href="../assets/css/base.css" />
     <link rel="stylesheet" href="../assets/css/videography.css" />
+    <script src="../assets/js/i18n.js" defer></script>
   </head>
 
-  <body>
+  <body data-page="videography">
     <div class="page">
-      <div class="back">
-        <a href="../index.html">← Back to Home</a>
+      <div class="top-bar">
+        <div class="back">
+          <a href="../index.html" data-i18n="video.back">← Kembali ke Beranda</a>
+        </div>
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button
+            type="button"
+            class="lang-btn active"
+            data-lang="id"
+            aria-pressed="true"
+          >
+            ID
+          </button>
+          <button
+            type="button"
+            class="lang-btn"
+            data-lang="en"
+            aria-pressed="false"
+          >
+            EN
+          </button>
+        </div>
       </div>
 
       <main class="card">
-        <h1>Videography</h1>
-        <p class="subtitle">
-          A collection of video highlights, promos, and personal storytelling projects.
+        <h1 data-i18n="video.title">Videografi</h1>
+        <p class="subtitle" data-i18n="video.subtitle">
+          Kumpulan video highlight, promo organisasi, dan proyek storytelling pribadi.
         </p>
 
         <div class="video-grid">
@@ -33,17 +54,28 @@
             <div class="thumb-wrap">
               <img
                 src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Sony_Handycam_DCR-VX700E_MiniDV_camcorder.jpg"
-                alt="Campus Event Highlight thumbnail"
+                alt="Highlight Event Kampus thumbnail"
               />
             </div>
             <div class="video-info">
-              <h2 class="video-title">Campus Event Highlight</h2>
-              <div class="video-meta">2024 • 3 min</div>
-              <p class="video-desc">
-                Short highlight video capturing the energy and atmosphere of a major campus event.
+              <h2 class="video-title" data-i18n="video.item1.title">
+                Highlight Event Kampus
+              </h2>
+              <div class="video-meta" data-i18n="video.item1.meta">
+                2024 • 3 menit
+              </div>
+              <p class="video-desc" data-i18n="video.item1.desc">
+                Video highlight singkat yang merekam energi dan suasana acara besar kampus.
               </p>
               <div class="video-link">
-                <a href="#" target="_blank" rel="noopener noreferrer">Watch on Instagram →</a>
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="video.watch"
+                >
+                  Tonton di Instagram →
+                </a>
               </div>
             </div>
           </article>
@@ -52,17 +84,28 @@
             <div class="thumb-wrap">
               <img
                 src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Sony_Handycam_DCR-VX700E_MiniDV_camcorder.jpg"
-                alt="Organization Promo Video thumbnail"
+                alt="Video Promo Organisasi thumbnail"
               />
             </div>
             <div class="video-info">
-              <h2 class="video-title">Organization Promo Video</h2>
-              <div class="video-meta">2024 • Promo</div>
-              <p class="video-desc">
-                A quick promotional video introducing the organization and its activities.
+              <h2 class="video-title" data-i18n="video.item2.title">
+                Video Promo Organisasi
+              </h2>
+              <div class="video-meta" data-i18n="video.item2.meta">
+                2024 • Promo
+              </div>
+              <p class="video-desc" data-i18n="video.item2.desc">
+                Video promosi singkat untuk memperkenalkan organisasi beserta kegiatannya.
               </p>
               <div class="video-link">
-                <a href="#" target="_blank" rel="noopener noreferrer">Watch on Instagram →</a>
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="video.watch"
+                >
+                  Tonton di Instagram →
+                </a>
               </div>
             </div>
           </article>
@@ -71,17 +114,28 @@
             <div class="thumb-wrap">
               <img
                 src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Sony_Handycam_DCR-VX700E_MiniDV_camcorder.jpg"
-                alt="Personal Short Film 1 thumbnail"
+                alt="Film Pendek Pribadi 1 thumbnail"
               />
             </div>
             <div class="video-info">
-              <h2 class="video-title">Personal Short Film</h2>
-              <div class="video-meta">2023 • 1 min</div>
-              <p class="video-desc">
-                Cinematic personal project exploring light, color, and mood.
+              <h2 class="video-title" data-i18n="video.item3.title">
+                Film Pendek Pribadi
+              </h2>
+              <div class="video-meta" data-i18n="video.item3.meta">
+                2023 • 1 menit
+              </div>
+              <p class="video-desc" data-i18n="video.item3.desc">
+                Proyek sinematik pribadi yang mengeksplorasi cahaya, warna, dan suasana.
               </p>
               <div class="video-link">
-                <a href="#" target="_blank" rel="noopener noreferrer">Watch on Instagram →</a>
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="video.watch"
+                >
+                  Tonton di Instagram →
+                </a>
               </div>
             </div>
           </article>
@@ -90,17 +144,28 @@
             <div class="thumb-wrap">
               <img
                 src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Sony_Handycam_DCR-VX700E_MiniDV_camcorder.jpg"
-                alt="Personal Short Film 2 thumbnail"
+                alt="Film Pendek Pribadi 2 thumbnail"
               />
             </div>
             <div class="video-info">
-              <h2 class="video-title">Personal Short Film</h2>
-              <div class="video-meta">2023 • 1 min</div>
-              <p class="video-desc">
-                Cinematic personal project exploring light, color, and mood.
+              <h2 class="video-title" data-i18n="video.item3.title">
+                Film Pendek Pribadi
+              </h2>
+              <div class="video-meta" data-i18n="video.item3.meta">
+                2023 • 1 menit
+              </div>
+              <p class="video-desc" data-i18n="video.item3.desc">
+                Proyek sinematik pribadi yang mengeksplorasi cahaya, warna, dan suasana.
               </p>
               <div class="video-link">
-                <a href="#" target="_blank" rel="noopener noreferrer">Watch on Instagram →</a>
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="video.watch"
+                >
+                  Tonton di Instagram →
+                </a>
               </div>
             </div>
           </article>
@@ -109,17 +174,28 @@
             <div class="thumb-wrap">
               <img
                 src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Sony_Handycam_DCR-VX700E_MiniDV_camcorder.jpg"
-                alt="Personal Short Film 3 thumbnail"
+                alt="Film Pendek Pribadi 3 thumbnail"
               />
             </div>
             <div class="video-info">
-              <h2 class="video-title">Personal Short Film</h2>
-              <div class="video-meta">2023 • 5 min</div>
-              <p class="video-desc">
-                Cinematic personal project exploring light, color, and mood.
+              <h2 class="video-title" data-i18n="video.item3.title">
+                Film Pendek Pribadi
+              </h2>
+              <div class="video-meta" data-i18n="video.item5.meta">
+                2023 • 5 menit
+              </div>
+              <p class="video-desc" data-i18n="video.item3.desc">
+                Proyek sinematik pribadi yang mengeksplorasi cahaya, warna, dan suasana.
               </p>
               <div class="video-link">
-                <a href="#" target="_blank" rel="noopener noreferrer">Watch on Instagram →</a>
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="video.watch"
+                >
+                  Tonton di Instagram →
+                </a>
               </div>
             </div>
           </article>

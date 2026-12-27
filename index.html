@@ -2,13 +2,13 @@
 <html lang="id">
   <head>
     <meta charset="UTF-8" />
-    <title>T. Radika – Portfolio</title>
+    <title>T. Radika – Portofolio</title>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
       content="Portofolio Radika Trimo Turjayanto – Mahasiswa Ilmu Komputer Universitas Lampung, asisten praktikum, videografer, dan content creator."
     />
-    <meta property="og:title" content="T. Radika – Portfolio" />
+    <meta property="og:title" content="T. Radika – Portofolio" />
     <meta
       property="og:description"
       content="Mahasiswa Ilmu Komputer yang membangun antarmuka web modern, eksperimen algoritma, serta karya fotografi dan videografi."
@@ -20,11 +20,13 @@
     />
     <link rel="stylesheet" href="assets/css/base.css" />
     <link rel="stylesheet" href="assets/css/home.css" />
+    <script src="assets/js/i18n.js" defer></script>
     <script src="assets/js/main.js" defer></script>
   </head>
 
-  <body>
+  <body data-page="home">
     <div class="page">
+
       <div class="main-layout">
         <!-- PROFILE -->
         <aside class="profile-wrapper">
@@ -38,24 +40,59 @@
             </div>
 
             <div class="role-box">
-              <span>I'm a </span><span id="role-text"></span><span class="cursor">|</span>
+              <span data-i18n="profile.rolePrefix">Saya</span>
+              <span id="role-text"></span><span class="cursor">|</span>
             </div>
 
             <div class="socials">
-              <a class="social-btn" href="https://instagram.com/radikatrimo" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-                <svg xmlns="http://www.w3.org/2000/svg" fill="#ffffff" viewBox="0 0 512 512" aria-hidden="true"><path d="M349.33,69.33a93.62,93.62,0,0,1,93.34,93.34V349.33a93.62,93.62,0,0,1-93.34,93.34H162.67a93.62,93.62,0,0,1-93.34-93.34V162.67a93.62,93.62,0,0,1,93.34-93.34H349.33m0-37.33H162.67C90.8,32,32,90.8,32,162.67V349.33C32,421.2,90.8,480,162.67,480H349.33C421.2,480,480,421.2,480,349.33V162.67C480,90.8,421.2,32,349.33,32Z"/><path d="M377.33,162.67a28,28,0,1,1,28-28A27.94,27.94,0,0,1,377.33,162.67Z"/><path d="M256,181.33A74.67,74.67,0,1,1,181.33,256,74.75,74.75,0,0,1,256,181.33M256,144A112,112,0,1,0,368,256,112,112,0,0,0,256,144Z"/></svg>
+              <a
+                class="social-btn"
+                href="https://instagram.com/radikatrimo"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" fill="#ffffff" viewBox="0 0 512 512" aria-hidden="true">
+                  <path d="M349.33,69.33a93.62,93.62,0,0,1,93.34,93.34V349.33a93.62,93.62,0,0,1-93.34,93.34H162.67a93.62,93.62,0,0,1-93.34-93.34V162.67a93.62,93.62,0,0,1,93.34-93.34H349.33m0-37.33H162.67C90.8,32,32,90.8,32,162.67V349.33C32,421.2,90.8,480,162.67,480H349.33C421.2,480,480,421.2,480,349.33V162.67C480,90.8,421.2,32,349.33,32Z" />
+                  <path d="M377.33,162.67a28,28,0,1,1,28-28A27.94,27.94,0,0,1,377.33,162.67Z" />
+                  <path d="M256,181.33A74.67,74.67,0,1,1,181.33,256,74.75,74.75,0,0,1,256,181.33M256,144A112,112,0,1,0,368,256,112,112,0,0,0,256,144Z" />
+                </svg>
               </a>
 
-              <a class="social-btn" href="https://youtube.com/@KET_ID" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
-                <svg xmlns="http://www.w3.org/2000/svg" fill="#ffffff" viewBox="0 0 512 512" aria-hidden="true"><path d="M508.64,148.79c0-45-33.1-81.2-74-81.2C379.24,65,322.74,64,265,64H247c-57.6,0-114.2,1-169.6,3.6-40.8,0-73.9,36.4-73.9,81.4C1,184.59-.06,220.19,0,255.79q-.15,53.4,3.4,106.9c0,45,33.1,81.5,73.9,81.5,58.2,2.7,117.9,3.9,178.6,3.8q91.2.3,178.6-3.8c40.9,0,74-36.5,74-81.5,2.4-35.7,3.5-71.3,3.4-107Q512.24,202.29,508.64,148.79ZM207,353.89V157.39l145,98.2Z"/></svg>
+              <a
+                class="social-btn"
+                href="https://youtube.com/@KET_ID"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="YouTube"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" fill="#ffffff" viewBox="0 0 512 512" aria-hidden="true">
+                  <path d="M508.64,148.79c0-45-33.1-81.2-74-81.2C379.24,65,322.74,64,265,64H247c-57.6,0-114.2,1-169.6,3.6-40.8,0-73.9,36.4-73.9,81.4C1,184.59-.06,220.19,0,255.79q-.15,53.4,3.4,106.9c0,45,33.1,81.5,73.9,81.5,58.2,2.7,117.9,3.9,178.6,3.8q91.2.3,178.6-3.8c40.9,0,74-36.5,74-81.5,2.4-35.7,3.5-71.3,3.4-107Q512.24,202.29,508.64,148.79ZM207,353.89V157.39l145,98.2Z" />
+                </svg>
               </a>
 
-              <a class="social-btn" href="https://www.linkedin.com/in/radikatrimo" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-                <svg xmlns="http://www.w3.org/2000/svg" fill="#ffffff" viewBox="0 0 512 512" aria-hidden="true"><path d="M444.17,32H70.28C49.85,32,32,46.7,32,66.89V441.61C32,461.91,49.85,480,70.28,480H444.06C464.6,480,480,461.79,480,441.61V66.89C480.12,46.7,464.6,32,444.17,32ZM170.87,405.43H106.69V205.88h64.18ZM141,175.54h-.46c-20.54,0-33.84-15.29-33.84-34.43,0-19.49,13.65-34.42,34.65-34.42s33.85,14.82,34.31,34.42C175.65,160.25,162.35,175.54,141,175.54ZM405.43,405.43H341.25V296.32c0-26.14-9.34-44-32.56-44-17.74,0-28.24,12-32.91,23.69-1.75,4.2-2.22,9.92-2.22,15.76V405.43H209.38V205.88h64.18v27.77c9.34-13.3,23.93-32.44,57.88-32.44,42.13,0,74,27.77,74,87.64Z"/></svg>
+              <a
+                class="social-btn"
+                href="https://www.linkedin.com/in/radikatrimo"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" fill="#ffffff" viewBox="0 0 512 512" aria-hidden="true">
+                  <path d="M444.17,32H70.28C49.85,32,32,46.7,32,66.89V441.61C32,461.91,49.85,480,70.28,480H444.06C464.6,480,480,461.79,480,441.61V66.89C480.12,46.7,464.6,32,444.17,32ZM170.87,405.43H106.69V205.88h64.18ZM141,175.54h-.46c-20.54,0-33.84-15.29-33.84-34.43,0-19.49,13.65-34.42,34.65-34.42s33.85,14.82,34.31,34.42C175.65,160.25,162.35,175.54,141,175.54ZM405.43,405.43H341.25V296.32c0-26.14-9.34-44-32.56-44-17.74,0-28.24,12-32.91,23.69-1.75,4.2-2.22,9.92-2.22,15.76V405.43H209.38V205.88h64.18v27.77c9.34-13.3,23.93-32.44,57.88-32.44,42.13,0,74,27.77,74,87.64Z" />
+                </svg>
               </a>
 
-              <a class="social-btn" href="https://github.com/rddikaa" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="#ffffff" aria-hidden="true"><path d="M256,32C132.3,32,32,134.9,32,261.7c0,101.5,64.2,187.5,153.2,217.9a17.56,17.56,0,0,0,3.8.4c8.3,0,11.5-6.1,11.5-11.4,0-5.5-.2-19.9-.3-39.1a102.4,102.4,0,0,1-22.6,2.7c-43.1,0-52.9-33.5-52.9-33.5-10.2-26.5-24.9-33.6-24.9-33.6-19.5-13.7-.1-14.1,1.4-14.1h.1c22.5,2,34.3,23.8,34.3,23.8,11.2,19.6,26.2,25.1,39.6,25.1a63,63,0,0,0,25.6-6c2-14.8,7.8-24.9,14.2-30.7-49.7-5.8-102-25.5-102-113.5,0-25.1,8.7-45.6,23-61.6-2.3-5.8-10-29.2,2.2-60.8a18.64,18.64,0,0,1,5-.5c8.1,0,26.4,3.1,56.6,24.1a208.21,208.21,0,0,1,112.2,0c30.2-21,48.5-24.1,56.6-24.1a18.64,18.64,0,0,1,5,.5c12.2,31.6,4.5,55,2.2,60.8,14.3,16.1,23,36.6,23,61.6,0,88.2-52.4,107.6-102.3,113.3,8,7.1,15.2,21.1,15.2,42.5,0,30.7-.3,55.5-.3,63,0,5.4,3.1,11.5,11.4,11.5a19.35,19.35,0,0,0,4-.4C415.9,449.2,480,363.1,480,261.7,480,134.9,379.7,32,256,32Z"/></svg>
+              <a
+                class="social-btn"
+                href="https://github.com/rddikaa"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="#ffffff" aria-hidden="true">
+                  <path d="M256,32C132.3,32,32,134.9,32,261.7c0,101.5,64.2,187.5,153.2,217.9a17.56,17.56,0,0,0,3.8.4c8.3,0,11.5-6.1,11.5-11.4,0-5.5-.2-19.9-.3-39.1a102.4,102.4,0,0,1-22.6,2.7c-43.1,0-52.9-33.5-52.9-33.5-10.2-26.5-24.9-33.6-24.9-33.6-19.5-13.7-.1-14.1,1.4-14.1h.1c22.5,2,34.3,23.8,34.3,23.8,11.2,19.6,26.2,25.1,39.6,25.1a63,63,0,0,0,25.6-6c2-14.8,7.8-24.9,14.2-30.7-49.7-5.8-102-25.5-102-113.5,0-25.1,8.7-45.6,23-61.6-2.3-5.8-10-29.2,2.2-60.8a18.64,18.64,0,0,1,5-.5c8.1,0,26.4,3.1,56.6,24.1a208.21,208.21,0,0,1,112.2,0c30.2-21,48.5-24.1,56.6-24.1a18.64,18.64,0,0,1,5,.5c12.2,31.6,4.5,55,2.2,60.8,14.3,16.1,23,36.6,23,61.6,0,88.2-52.4,107.6-102.3,113.3,8,7.1,15.2,21.1,15.2,42.5,0,30.7-.3,55.5-.3,63,0,5.4,3.1,11.5,11.4,11.5a19.35,19.35,0,0,0,4-.4C415.9,449.2,480,363.1,480,261.7,480,134.9,379.7,32,256,32Z" />
+                </svg>
               </a>
             </div>
 
@@ -63,7 +100,7 @@
               <div class="info-row">
                 <div class="info-icon" aria-hidden="true">📧</div>
                 <div>
-                  <div class="info-label">Email</div>
+                  <div class="info-label" data-i18n="profile.emailLabel">Email</div>
                   <div class="info-value">
                     <a href="mailto:radikatrimo@outlook.com">radikatrimo@outlook.com</a>
                   </div>
@@ -72,13 +109,16 @@
               <div class="info-row">
                 <div class="info-icon" aria-hidden="true">📍</div>
                 <div>
-                  <div class="info-label">Location</div>
+                  <div class="info-label" data-i18n="profile.locationLabel">Lokasi</div>
                   <div class="info-value">Lampung, Indonesia</div>
                 </div>
               </div>
             </div>
 
-            <a href="assets/docs/cv-radika.pdf" class="btn-cv" download>⬇ Download CV</a>
+            <a href="assets/docs/cv-radika.pdf" class="btn-cv" download>
+              <span aria-hidden="true">⬇</span>
+              <span data-i18n="profile.downloadCv">Unduh CV</span>
+            </a>
           </div>
         </aside>
 
@@ -87,56 +127,75 @@
           <div class="content-card-inner">
             <!-- ABOUT -->
             <section>
-              <h1 class="about-title">About Me</h1>
-              <p>
-                I'm a Computer Science student who enjoys building clean, modern web interfaces and exploring how technology can solve real problems.
-                I'm also a content creator with a passion for photography and videography, and I love capturing moments as creatively as I build projects.
+              <div class="card-header">
+                <h1 class="about-title" data-i18n="about.title">Tentang Saya</h1>
+                <div class="lang-switch" role="group" aria-label="Language switcher">
+                  <button type="button" class="lang-btn active" data-lang="id" aria-pressed="true">ID</button>
+                  <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+                </div>
+              </div>
+              <p data-i18n="about.body">
+                Saya mahasiswa Ilmu Komputer yang senang membangun antarmuka web modern yang bersih dan mengeksplorasi bagaimana teknologi bisa menyelesaikan masalah nyata. Saya juga seorang content creator dengan minat di bidang fotografi dan videografi, dan senang mengabadikan momen sekreatif saya membangun proyek.
               </p>
             </section>
 
             <!-- EXPERIENCE -->
             <section class="section-block" id="experience">
-              <h2 class="section-title">Experience</h2>
+              <h2 class="section-title" data-i18n="exp.title">Pengalaman</h2>
               <div class="timeline">
                 <article class="timeline-item">
                   <div class="timeline-header">
-                    <h3 class="timeline-role">Asisten Praktikum – Pengenalan Pemrograman</h3>
+                    <h3 class="timeline-role" data-i18n="exp.item1.role">
+                      Asisten Praktikum – Pengenalan Pemrograman
+                    </h3>
                     <span class="timeline-period">2026</span>
                   </div>
                   <div class="timeline-org">Universitas Lampung (Unila)</div>
-                  <p class="timeline-desc">
+                  <p class="timeline-desc" data-i18n="exp.item1.desc">
                     Mengevaluasi dan menilai tugas praktikum mahasiswa, mencakup penyusunan flowchart, kerapian format kode, dan penjelasan program.
                   </p>
                   <div class="timeline-tags">
                     <span class="tag">Code Review</span>
                     <span class="tag">Flowchart</span>
-                    <span class="tag">Evaluasi Tugas</span>
+                    <span class="tag" data-i18n="exp.item1.tag3">Evaluasi Tugas</span>
                   </div>
                 </article>
 
                 <article class="timeline-item">
                   <div class="timeline-header">
-                    <h3 class="timeline-role">UI/UX Redesign Team Member</h3>
-                    <span class="timeline-period">Nov – Des 2026</span>
+                    <h3 class="timeline-role" data-i18n="exp.item2.role">
+                      Anggota Tim Redesign UI/UX
+                    </h3>
+                    <span class="timeline-period" data-i18n="exp.item2.period">
+                      Nov – Des 2026
+                    </span>
                   </div>
-                  <div class="timeline-org">UKM Rakanila (ukmrakanila.com) · Proyek IMK Kelompok 5B</div>
-                  <p class="timeline-desc">
+                  <div class="timeline-org" data-i18n="exp.item2.org">
+                    UKM Rakanila (ukmrakanila.com) · Proyek IMK Kelompok 5B
+                  </div>
+                  <p class="timeline-desc" data-i18n="exp.item2.desc">
                     Berkolaborasi dalam tim beranggotakan 4 orang untuk merancang ulang antarmuka website melalui wawancara stakeholder, user persona, skenario pengguna, hingga storyboard di Figma.
                   </p>
                   <div class="timeline-tags">
                     <span class="tag">UI/UX</span>
                     <span class="tag">Figma</span>
-                    <span class="tag">User Research</span>
+                    <span class="tag" data-i18n="exp.item2.tag3">Riset Pengguna</span>
                   </div>
                 </article>
 
                 <article class="timeline-item">
                   <div class="timeline-header">
-                    <h3 class="timeline-role">Content Creator &amp; Videographer</h3>
-                    <span class="timeline-period">2026 – Sekarang</span>
+                    <h3 class="timeline-role" data-i18n="exp.item3.role">
+                      Content Creator &amp; Videografer
+                    </h3>
+                    <span class="timeline-period" data-i18n="exp.item3.period">
+                      2026 – Sekarang
+                    </span>
                   </div>
-                  <div class="timeline-org">YouTube (@KET_ID) &amp; Instagram (@shotgrafi)</div>
-                  <p class="timeline-desc">
+                  <div class="timeline-org">
+                    YouTube (@KET_ID) &amp; Instagram (@shotgrafi)
+                  </div>
+                  <p class="timeline-desc" data-i18n="exp.item3.desc">
                     Memproduksi video edukasi singkat dari penulisan naskah, voiceover, hingga penyuntingan, serta mengembangkan dokumentasi fotografi dan videografi.
                   </p>
                   <div class="timeline-tags">
@@ -150,11 +209,13 @@
 
             <!-- SKILLS -->
             <section class="section-block" id="skills">
-              <h2 class="section-title">Skills</h2>
+              <h2 class="section-title" data-i18n="skills.title">Keahlian</h2>
 
               <div class="skills-groups">
                 <div class="skill-group">
-                  <h3 class="skill-group-title">Programming &amp; Web</h3>
+                  <h3 class="skill-group-title" data-i18n="skills.group1">
+                    Pemrograman &amp; Web
+                  </h3>
                   <ul class="skill-chips">
                     <li class="skill-chip">C++</li>
                     <li class="skill-chip">Python</li>
@@ -164,7 +225,9 @@
                 </div>
 
                 <div class="skill-group">
-                  <h3 class="skill-group-title">Tools &amp; Workflow</h3>
+                  <h3 class="skill-group-title" data-i18n="skills.group2">
+                    Alat &amp; Alur Kerja
+                  </h3>
                   <ul class="skill-chips">
                     <li class="skill-chip">Git &amp; GitHub</li>
                     <li class="skill-chip">Figma</li>
@@ -173,39 +236,48 @@
                 </div>
 
                 <div class="skill-group">
-                  <h3 class="skill-group-title">Creative &amp; Media</h3>
+                  <h3 class="skill-group-title" data-i18n="skills.group3">
+                    Kreatif &amp; Media
+                  </h3>
                   <ul class="skill-chips">
-                    <li class="skill-chip">Videography</li>
-                    <li class="skill-chip">Photography</li>
-                    <li class="skill-chip">Video Editing</li>
+                    <li class="skill-chip" data-i18n="skills.videography">Videografi</li>
+                    <li class="skill-chip" data-i18n="skills.photography">Fotografi</li>
+                    <li class="skill-chip" data-i18n="skills.videoEditing">Editing Video</li>
                     <li class="skill-chip">CapCut</li>
-                    <li class="skill-chip">Content Creation</li>
+                    <li class="skill-chip" data-i18n="skills.contentCreation">Pembuatan Konten</li>
                   </ul>
                 </div>
               </div>
             </section>
+
             <!-- PORTFOLIO -->
             <section class="section-block">
-              <h2 class="section-title">My Portfolio</h2>
+              <h2 class="section-title" data-i18n="portfolio.title">
+                Portofolio Saya
+              </h2>
 
               <div class="portfolio-grid">
                 <div class="portfolio-item">
                   <div class="portfolio-icon-bg" aria-hidden="true">
                     <svg viewBox="0 0 58 58" xmlns="http://www.w3.org/2000/svg">
-                      <path fill="#556080" d="M45,15.5l-4-10H17l-4,10H3.799C1.701,15.5,0,17.201,0,19.299v29.368C0,50.784,1.716,52.5,3.833,52.5h50.333c2.117,0,3.833-1.716,3.833-3.833V19.299c0-2.098-1.701-3.799-3.799-3.799H45z"/>
-                      <circle fill="#424A60" stroke="#2B313D" stroke-width="2" cx="29" cy="31.5" r="17"/>
-                      <circle fill="#7383BF" cx="29" cy="31.5" r="11"/>
-                      <rect x="6" y="10.5" fill="#38454F" width="4" height="5"/>
-                      <circle fill="#EFCE4A" cx="51" cy="22.5" r="3"/>
+                      <path fill="#556080" d="M45,15.5l-4-10H17l-4,10H3.799C1.701,15.5,0,17.201,0,19.299v29.368C0,50.784,1.716,52.5,3.833,52.5h50.333c2.117,0,3.833-1.716,3.833-3.833V19.299c0-2.098-1.701-3.799-3.799-3.799H45z" />
+                      <circle fill="#424A60" stroke="#2B313D" stroke-width="2" cx="29" cy="31.5" r="17" />
+                      <circle fill="#7383BF" cx="29" cy="31.5" r="11" />
+                      <rect x="6" y="10.5" fill="#38454F" width="4" height="5" />
+                      <circle fill="#EFCE4A" cx="51" cy="22.5" r="3" />
                     </svg>
                   </div>
                   <div class="portfolio-content">
-                    <div class="portfolio-name">Videography</div>
-                    <div class="portfolio-desc">
+                    <div class="portfolio-name" data-i18n="portfolio.video.title">
+                      Videografi
+                    </div>
+                    <div class="portfolio-desc" data-i18n="portfolio.video.desc">
                       Mengabadikan momen di event kampus dan organisasi.
                     </div>
                     <div class="portfolio-link">
-                      <a href="pages/videography.html">Go to Check →</a>
+                      <a href="pages/videography.html" data-i18n="portfolio.check">
+                        Lihat Detail →
+                      </a>
                     </div>
                   </div>
                 </div>
@@ -213,20 +285,24 @@
                 <div class="portfolio-item">
                   <div class="portfolio-icon-bg" aria-hidden="true">
                     <svg viewBox="0 0 306 344.35" xmlns="http://www.w3.org/2000/svg">
-                      <path fill="#00599C" d="M302.107,258.262c2.401-4.159,3.893-8.845,3.893-13.053V99.14c0-4.208-1.49-8.893-3.892-13.052L153,172.175L302.107,258.262z"/>
-                      <path fill="#004482" d="M166.25,341.193l126.5-73.034c3.644-2.104,6.956-5.737,9.357-9.897L153,172.175L3.893,258.263c2.401,4.159,5.714,7.793,9.357,9.896l126.5,73.034C147.037,345.401,158.963,345.401,166.25,341.193z"/>
-                      <path fill="#659AD2" d="M302.108,86.087c-2.402-4.16-5.715-7.793-9.358-9.897L166.25,3.156c-7.287-4.208-19.213-4.208-26.5,0L13.25,76.19C5.962,80.397,0,90.725,0,99.14v146.069c0,4.208,1.491,8.894,3.893,13.053L153,172.175L302.108,86.087z"/>
-                      <path fill="#FFFFFF" d="M153,274.175c-56.243,0-102-45.757-102-102s45.757-102,102-102c36.292,0,70.139,19.53,88.331,50.968l-44.143,25.544c-9.105-15.736-26.038-25.512-44.188-25.512c-28.122,0-51,22.878-51,51c0,28.121,22.878,51,51,51c18.152,0,35.085-9.776,44.191-25.515l44.143,25.543C223.142,254.644,189.294,274.175,153,274.175z"/>
-                      <polygon fill="#FFFFFF" points="255,166.508 243.666,166.508 243.666,155.175 232.334,155.175 232.334,166.508 221,166.508 221,177.841 232.334,177.841 232.334,189.175 243.666,189.175 243.666,177.841 255,177.841"/>
-                      <polygon fill="#FFFFFF" points="297.5,166.508 286.166,166.508 286.166,155.175 274.834,155.175 274.834,166.508 263.5,166.508 263.5,177.841 274.834,177.841 274.834,189.175 286.166,189.175 286.166,177.841 297.5,177.841"/>
+                      <path fill="#00599C" d="M302.107,258.262c2.401-4.159,3.893-8.845,3.893-13.053V99.14c0-4.208-1.49-8.893-3.892-13.052L153,172.175L302.107,258.262z" />
+                      <path fill="#004482" d="M166.25,341.193l126.5-73.034c3.644-2.104,6.956-5.737,9.357-9.897L153,172.175L3.893,258.263c2.401,4.159,5.714,7.793,9.357,9.896l126.5,73.034C147.037,345.401,158.963,345.401,166.25,341.193z" />
+                      <path fill="#659AD2" d="M302.108,86.087c-2.402-4.16-5.715-7.793-9.358-9.897L166.25,3.156c-7.287-4.208-19.213-4.208-26.5,0L13.25,76.19C5.962,80.397,0,90.725,0,99.14v146.069c0,4.208,1.491,8.894,3.893,13.053L153,172.175L302.108,86.087z" />
+                      <path fill="#FFFFFF" d="M153,274.175c-56.243,0-102-45.757-102-102s45.757-102,102-102c36.292,0,70.139,19.53,88.331,50.968l-44.143,25.544c-9.105-15.736-26.038-25.512-44.188-25.512c-28.122,0-51,22.878-51,51c0,28.121,22.878,51,51,51c18.152,0,35.085-9.776,44.191-25.515l44.143,25.543C223.142,254.644,189.294,274.175,153,274.175z" />
+                      <polygon fill="#FFFFFF" points="255,166.508 243.666,166.508 243.666,155.175 232.334,155.175 232.334,166.508 221,166.508 221,177.841 232.334,177.841 232.334,189.175 243.666,189.175 243.666,177.841 255,177.841" />
+                      <polygon fill="#FFFFFF" points="297.5,166.508 286.166,166.508 286.166,155.175 274.834,155.175 274.834,166.508 263.5,166.508 263.5,177.841 274.834,177.841 274.834,189.175 286.166,189.175 286.166,177.841 297.5,177.841" />
                     </svg>
                   </div>
                   <div class="portfolio-content">
-                    <div class="portfolio-name">Basic C++ Projects</div>
-                    <div class="portfolio-desc">
+                    <div class="portfolio-name" data-i18n="portfolio.cpp.title">
+                      Proyek Dasar C++
+                    </div>
+                    <div class="portfolio-desc" data-i18n="portfolio.cpp.desc">
                       Kumpulan program dasar C++, logika pemrograman, dan latihan praktikum.
                     </div>
-                    <div class="portfolio-link"><a href="#">Go to Check →</a></div>
+                    <div class="portfolio-link">
+                      <a href="#" data-i18n="portfolio.check">Lihat Detail →</a>
+                    </div>
                   </div>
                 </div>
 
@@ -238,29 +314,37 @@
                     </svg>
                   </div>
                   <div class="portfolio-content">
-                    <div class="portfolio-name">Web Development</div>
-                    <div class="portfolio-desc">
-                      Membangun landing page, portfolio, UI, dan mini projects.
+                    <div class="portfolio-name" data-i18n="portfolio.web.title">
+                      Pengembangan Web
                     </div>
-                    <div class="portfolio-link"><a href="#">Go to Check →</a></div>
+                    <div class="portfolio-desc" data-i18n="portfolio.web.desc">
+                      Membangun landing page, portofolio, UI, dan proyek mini.
+                    </div>
+                    <div class="portfolio-link">
+                      <a href="#" data-i18n="portfolio.check">Lihat Detail →</a>
+                    </div>
                   </div>
                 </div>
 
                 <div class="portfolio-item">
                   <div class="portfolio-icon-bg" aria-hidden="true">
                     <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
-                      <path d="M13.0164 2C10.8193 2 9.03825 3.72453 9.03825 5.85185V8.51852H15.9235V9.25926H5.97814C3.78107 9.25926 2 10.9838 2 13.1111V18.8889C2 21.0162 3.78107 22.7407 5.97814 22.7407H8.27322V19.4815C8.27322 17.3542 10.0543 15.6296 12.2514 15.6296H19.5956C21.4547 15.6296 22.9617 14.1704 22.9617 12.3704V5.85185C22.9617 3.72453 21.1807 2 18.9836 2H13.0164Z" fill="#306998"/>
-                      <circle cx="12.0984" cy="5.40741" r="1.333" fill="#ffffff"/>
-                      <path d="M18.9834 30C21.1805 30 22.9616 28.2755 22.9616 26.1482V23.4815H16.0763V22.7408H26.0217C28.2188 22.7408 29.9998 21.0162 29.9998 18.8889V13.1111C29.9998 10.9838 28.2188 9.25928 26.0217 9.25928H23.7266V12.5185C23.7266 14.6459 21.9455 16.3704 19.7485 16.3704H12.4042C10.5451 16.3704 9.03809 17.8296 9.03809 19.6296V26.1482C9.03809 28.2755 10.8192 30 13.0162 30H18.9834Z" fill="#FFD43B"/>
-                      <circle cx="19.9015" cy="26.5926" r="1.333" fill="#ffffff"/>
+                      <path d="M13.0164 2C10.8193 2 9.03825 3.72453 9.03825 5.85185V8.51852H15.9235V9.25926H5.97814C3.78107 9.25926 2 10.9838 2 13.1111V18.8889C2 21.0162 3.78107 22.7407 5.97814 22.7407H8.27322V19.4815C8.27322 17.3542 10.0543 15.6296 12.2514 15.6296H19.5956C21.4547 15.6296 22.9617 14.1704 22.9617 12.3704V5.85185C22.9617 3.72453 21.1807 2 18.9836 2H13.0164Z" fill="#306998" />
+                      <circle cx="12.0984" cy="5.40741" r="1.333" fill="#ffffff" />
+                      <path d="M18.9834 30C21.1805 30 22.9616 28.2755 22.9616 26.1482V23.4815H16.0763V22.7408H26.0217C28.2188 22.7408 29.9998 21.0162 29.9998 18.8889V13.1111C29.9998 10.9838 28.2188 9.25928 26.0217 9.25928H23.7266V12.5185C23.7266 14.6459 21.9455 16.3704 19.7485 16.3704H12.4042C10.5451 16.3704 9.03809 17.8296 9.03809 19.6296V26.1482C9.03809 28.2755 10.8192 30 13.0162 30H18.9834Z" fill="#FFD43B" />
+                      <circle cx="19.9015" cy="26.5926" r="1.333" fill="#ffffff" />
                     </svg>
                   </div>
                   <div class="portfolio-content">
-                    <div class="portfolio-name">Algorithms</div>
-                    <div class="portfolio-desc">
+                    <div class="portfolio-name" data-i18n="portfolio.algo.title">
+                      Algoritma
+                    </div>
+                    <div class="portfolio-desc" data-i18n="portfolio.algo.desc">
                       Kumpulan latihan struktur data &amp; analisis kompleksitas algoritma.
                     </div>
-                    <div class="portfolio-link"><a href="#">Go to Check →</a></div>
+                    <div class="portfolio-link">
+                      <a href="#" data-i18n="portfolio.check">Lihat Detail →</a>
+                    </div>
                   </div>
                 </div>
               </div>
