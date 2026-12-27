@@ -491,18 +491,3 @@
   }
 }
 
-@media (max-width: 480px) {
-  .timeline-header {
-    flex-direction: column-reverse;
-    align-items: stretch;
-    gap: 6px;
-  }
-
-  .timeline-role {
-    flex: none;
-  }
-
-  .timeline-period {
-    align-self: flex-end; /* badge tetap menempel di pojok kanan atas */
-  }
-}
