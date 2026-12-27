@@ -15,22 +15,18 @@ const TRANSLATIONS = {
       "Saya mahasiswa Ilmu Komputer yang senang membangun antarmuka web modern yang bersih dan mengeksplorasi bagaimana teknologi bisa menyelesaikan masalah nyata. Saya juga seorang content creator dengan minat di bidang fotografi dan videografi, dan senang mengabadikan momen sekreatif saya membangun proyek.",
 
     "exp.title": "Pengalaman",
-    "exp.item1.role": "Asisten Praktikum – Pengenalan Pemrograman",
+    "exp.item1.role": "Asisten Dosen – Pengenalan Pemrograman",
     "exp.item1.desc":
-      "Mengevaluasi dan menilai tugas praktikum mahasiswa, mencakup penyusunan flowchart, kerapian format kode, dan penjelasan program.",
-    "exp.item1.tag3": "Evaluasi Tugas",
+      "Mengevaluasi dan menilai tugas praktikum mahasiswa. Membantu mengajarkan serta membimbing mahasiswa dalam memahami materi pemrograman C++.",
 
-    "exp.item2.role": "Anggota Tim Redesign UI/UX",
-    "exp.item2.period": "Nov – Des 2026",
-    "exp.item2.org": "UKM Rakanila (ukmrakanila.com) · Proyek IMK Kelompok 5B",
+    "exp.item2.role": "Magang Videografer",
+    "exp.item2.period": "Jan – Des 2026",
+    "exp.item2.org": "Humas Universitas Lampung (Unila)",
     "exp.item2.desc":
-      "Berkolaborasi dalam tim beranggotakan 4 orang untuk merancang ulang antarmuka website melalui wawancara stakeholder, user persona, skenario pengguna, hingga storyboard di Figma.",
-    "exp.item2.tag3": "Riset Pengguna",
-
-    "exp.item3.role": "Content Creator & Videografer",
-    "exp.item3.period": "2026 – Sekarang",
-    "exp.item3.desc":
-      "Memproduksi video edukasi singkat dari penulisan naskah, voiceover, hingga penyuntingan, serta mengembangkan dokumentasi fotografi dan videografi.",
+      "Bertugas sebagai videografer magang dalam mendokumentasikan kegiatan kampus dan memproduksi konten video untuk kebutuhan publikasi Humas Universitas Lampung.",
+    "exp.item2.tag1": "Videografi",
+    "exp.item2.tag2": "Dokumentasi",
+    "exp.item2.tag3": "Editing Video",
 
     "skills.title": "Keahlian",
     "skills.group1": "Pemrograman & Web",
@@ -89,23 +85,19 @@ const TRANSLATIONS = {
       "I'm a Computer Science student who enjoys building clean, modern web interfaces and exploring how technology can solve real problems. I'm also a content creator with a passion for photography and videography, and I love capturing moments as creatively as I build projects.",
 
     "exp.title": "Experience",
-    "exp.item1.role": "Programming Practicum Teaching Assistant",
+    "exp.item1.role": "Teaching Assistant – Introduction to Programming",
     "exp.item1.desc":
-      "Evaluated and graded student lab submissions covering flowcharts, code formatting, and program explanations.",
-    "exp.item1.tag3": "Grading",
+      "Evaluated and graded student practicum assignments. Assisted in teaching and guiding students through C++ programming fundamentals.",
 
-    "exp.item2.role": "UI/UX Redesign Team Member",
-    "exp.item2.period": "Nov – Dec 2026",
-    "exp.item2.org": "UKM Rakanila (ukmrakanila.com) · HCI Group Project 5B",
+    "exp.item2.role": "Videography Intern",
+    "exp.item2.period": "Jan – Dec 2026",
+    "exp.item2.org": "Public Relations, Universitas Lampung (Unila)",
     "exp.item2.desc":
-      "Collaborated in a 4-person team to redesign the website interface through stakeholder interviews, user personas, user scenarios, and Figma storyboards.",
-    "exp.item2.tag3": "User Research",
-
-    "exp.item3.role": "Content Creator & Videographer",
-    "exp.item3.period": "2026 – Present",
-    "exp.item3.desc":
-      "Produced short educational videos from scripting and voiceover to editing, alongside photography and videography documentation.",
-
+      "Worked as a videography intern documenting campus events and producing video content for Universitas Lampung Public Relations.",
+    "exp.item2.tag1": "Videography",
+    "exp.item2.tag2": "Documentation",
+    "exp.item2.tag3": "Video Editing",
+    
     "skills.title": "Skills",
     "skills.group1": "Programming & Web",
     "skills.group2": "Tools & Workflow",
